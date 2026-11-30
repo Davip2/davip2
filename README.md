@@ -66,8 +66,6 @@ Aplicação para gerenciamento de tarefas, desenvolvida para praticar manipulaç
 
 🎯 Minha filosofia
 
-«Não preciso saber tudo para começar. Preciso começar para aprender, praticar e evoluir.»
-
 Cada projeto representa uma nova oportunidade de aprender, cada erro traz uma nova descoberta e cada commit marca mais um passo nessa jornada.
 
 ---
@@ -75,5 +73,5 @@ Cada projeto representa uma nova oportunidade de aprender, cada erro traz uma no
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,50:1D4E89,100:36B5A0&height=100&section=footer" width="100%" />
 </p><p align="center">
-  **🚀 Aprendendo, construindo e evoluindo um commit de cada vez.**
+  *🚀 Aprendendo, construindo e evoluindo um commit de cada vez.*
 </p>
